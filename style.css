@@ -1,0 +1,157 @@
+/* ========================
+   RESET
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ========================
+   BODY
+======================== */
+body {
+  background-color: #f4f6f8;
+  padding: 30px;
+  color: #333;
+}
+
+/* ========================
+   HEADING
+======================== */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* ========================
+   USERS LIST
+======================== */
+ul {
+  list-style: none;
+  max-width: 650px;
+  margin: auto;
+  padding: 0;
+}
+
+ul li {
+  background: #ffffff;
+  margin-bottom: 12px;
+  padding: 15px 18px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  min-height: 75px;            /* prevents shake */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================
+   USER INFO (IMAGE + NAME)
+======================== */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-info span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* 🔒 FIX IMAGE SIZE */
+.user-info img {
+  width: 50px;             /* fixed width */
+  height: 50px;            /* fixed height */
+  border-radius: 50%;      /* round image */
+  object-fit: cover;       /* crop to fill box */
+  flex-shrink: 0;
+  border: 2px solid #007bff;
+}
+
+/* ========================
+   BUTTON
+======================== */
+button {
+  min-width: 120px;          
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 500;
+
+  background-color: #007bff;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* ========================
+   USER DETAILS CARD
+======================== */
+#details {
+  max-width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ========================
+   USER DETAILS TEXT
+======================== */
+#details p {
+  margin: 8px 0;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* 🔒 FIX IMAGE SIZE DETAILS PAGE */
+#details img {
+  width: 150px;           /* fixed width */
+  height: 150px;          /* fixed height */
+  border-radius: 50%;     /* round */
+  object-fit: cover;      /* crop to fill box */
+  border: 3px solid #007bff;
+  margin: 18px 0;
+}
+
+/* ========================
+   BACK BUTTON
+======================== */
+#details button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  ul li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
